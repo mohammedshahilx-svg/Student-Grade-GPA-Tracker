@@ -1,0 +1,550 @@
+150
+Afia Rahman
+4
+Physics-I
+4.00
+Mathematics-II
+3.95
+English-II
+3.90
+Programming & Problem Solving
+4.00
+128
+Ishrat Jahan
+4
+Physics-I
+4.00
+Mathematics-II
+3.95
+English-II
+3.90
+Programming & Problem Solving
+3.95
+106
+Faria Islam
+4
+Physics-I
+4.00
+Mathematics-II
+3.90
+English-II
+3.95
+Programming & Problem Solving
+3.85
+134
+Mim Akter
+4
+Physics-I
+3.95
+Mathematics-II
+3.85
+English-II
+4.00
+Programming & Problem Solving
+3.90
+142
+Oishi Sultana
+4
+Physics-I
+3.95
+Mathematics-II
+3.90
+English-II
+3.85
+Programming & Problem Solving
+4.00
+146
+Nafisa Tabassum
+4
+Physics-I
+3.90
+Mathematics-II
+4.00
+English-II
+3.95
+Programming & Problem Solving
+3.85
+116
+Anika Tasnim
+4
+Physics-I
+3.90
+Mathematics-II
+3.95
+English-II
+4.00
+Programming & Problem Solving
+3.85
+110
+Tasmia Noor
+4
+Physics-I
+3.95
+Mathematics-II
+4.00
+English-II
+3.85
+Programming & Problem Solving
+3.90
+120
+Sanjida Haque
+4
+Physics-I
+3.95
+Mathematics-II
+3.80
+English-II
+3.90
+Programming & Problem Solving
+4.00
+140
+Rumana Akter
+4
+Physics-I
+3.85
+Mathematics-II
+3.90
+English-II
+3.80
+Programming & Problem Solving
+3.95
+130
+Zarin Tasnim
+4
+Physics-I
+3.90
+Mathematics-II
+3.80
+English-II
+3.95
+Programming & Problem Solving
+3.85
+102
+Nusrat Jahan
+4
+Physics-I
+3.90
+Mathematics-II
+3.85
+English-II
+3.75
+Programming & Problem Solving
+4.00
+136
+Farzana Yasmin
+4
+Physics-I
+3.80
+Mathematics-II
+3.95
+English-II
+3.85
+Programming & Problem Solving
+3.90
+104
+Mehjabin Rahman
+4
+Physics-I
+3.80
+Mathematics-II
+3.90
+English-II
+3.85
+Programming & Problem Solving
+3.95
+144
+Tanjila Ahmed
+4
+Physics-I
+3.75
+Mathematics-II
+3.85
+English-II
+3.95
+Programming & Problem Solving
+3.90
+124
+Sabrina Rahman
+4
+Physics-I
+3.85
+Mathematics-II
+3.95
+English-II
+3.90
+Programming & Problem Solving
+3.75
+148
+Mahrin Islam
+4
+Physics-I
+3.85
+Mathematics-II
+3.75
+English-II
+3.90
+Programming & Problem Solving
+3.95
+138
+Samia Chowdhury
+4
+Physics-I
+3.90
+Mathematics-II
+3.75
+English-II
+3.95
+Programming & Problem Solving
+3.85
+114
+Maliha Sultana
+4
+Physics-I
+3.85
+Mathematics-II
+3.75
+English-II
+3.95
+Programming & Problem Solving
+3.80
+132
+Labiba Noor
+4
+Physics-I
+3.75
+Mathematics-II
+3.90
+English-II
+3.85
+Programming & Problem Solving
+3.80
+126
+Nabila Sayeed
+4
+Physics-I
+3.70
+Mathematics-II
+3.85
+English-II
+3.95
+Programming & Problem Solving
+3.80
+112
+Sadia Afrin
+4
+Physics-I
+3.70
+Mathematics-II
+3.85
+English-II
+3.80
+Programming & Problem Solving
+3.90
+122
+Jannatul Ferdous
+4
+Physics-I
+3.80
+Mathematics-II
+3.90
+English-II
+3.70
+Programming & Problem Solving
+3.85
+118
+Rafia Islam
+4
+Physics-I
+3.75
+Mathematics-II
+3.65
+English-II
+3.85
+Programming & Problem Solving
+3.95
+108
+Sumaiya Akter
+4
+Physics-I
+3.65
+Mathematics-II
+3.80
+English-II
+3.90
+Programming & Problem Solving
+3.75
+101
+Aarav Hossain
+4
+Physics-I
+3.75
+Mathematics-II
+3.50
+English-II
+3.80
+Programming & Problem Solving
+3.90
+123
+Tahmid Hasan
+4
+Physics-I
+3.60
+Mathematics-II
+3.75
+English-II
+3.50
+Programming & Problem Solving
+3.80
+135
+Ayman Siddique
+4
+Physics-I
+3.65
+Mathematics-II
+3.50
+English-II
+3.75
+Programming & Problem Solving
+3.60
+141
+Fahim Rahman
+4
+Physics-I
+3.55
+Mathematics-II
+3.65
+English-II
+3.50
+Programming & Problem Solving
+3.75
+115
+Nabil Hossain
+4
+Physics-I
+3.55
+Mathematics-II
+3.70
+English-II
+3.45
+Programming & Problem Solving
+3.65
+149
+Shahriar Kabir
+4
+Physics-I
+3.50
+Mathematics-II
+3.65
+English-II
+3.40
+Programming & Problem Solving
+3.75
+111
+Farhan Mahmud
+4
+Physics-I
+3.45
+Mathematics-II
+3.60
+English-II
+3.55
+Programming & Problem Solving
+3.70
+127
+Rifat Islam
+4
+Physics-I
+3.50
+Mathematics-II
+3.40
+English-II
+3.65
+Programming & Problem Solving
+3.55
+145
+Rakibul Islam
+4
+Physics-I
+3.40
+Mathematics-II
+3.60
+English-II
+3.50
+Programming & Problem Solving
+3.55
+131
+Arif Hossain
+4
+Physics-I
+3.35
+Mathematics-II
+3.55
+English-II
+3.40
+Programming & Problem Solving
+3.65
+119
+Mahin Rahman
+4
+Physics-I
+3.40
+Mathematics-II
+3.55
+English-II
+3.60
+Programming & Problem Solving
+3.35
+105
+Sakib Hasan
+4
+Physics-I
+3.50
+Mathematics-II
+3.25
+English-II
+3.75
+Programming & Problem Solving
+3.40
+103
+Tanvir Ahmed
+4
+Physics-I
+3.25
+Mathematics-II
+3.50
+English-II
+3.40
+Programming & Problem Solving
+3.60
+137
+Sabbir Ahmed
+4
+Physics-I
+3.45
+Mathematics-II
+3.30
+English-II
+3.55
+Programming & Problem Solving
+3.40
+107
+Raihan Kabir
+4
+Physics-I
+3.20
+Mathematics-II
+3.40
+English-II
+3.60
+Programming & Problem Solving
+3.50
+147
+Asif Mahmud
+4
+Physics-I
+3.30
+Mathematics-II
+3.45
+English-II
+3.55
+Programming & Problem Solving
+3.40
+121
+Abrar Fahim
+4
+Physics-I
+3.30
+Mathematics-II
+3.50
+English-II
+3.25
+Programming & Problem Solving
+3.60
+129
+Samiul Haque
+4
+Physics-I
+3.25
+Mathematics-II
+3.45
+English-II
+3.50
+Programming & Problem Solving
+3.40
+117
+Shafin Ahmed
+4
+Physics-I
+3.15
+Mathematics-II
+3.45
+English-II
+3.30
+Programming & Problem Solving
+3.55
+139
+Nayeem Hasan
+4
+Physics-I
+3.20
+Mathematics-II
+3.40
+English-II
+3.35
+Programming & Problem Solving
+3.50
+143
+Shakib Mahmud
+4
+Physics-I
+3.15
+Mathematics-II
+3.25
+English-II
+3.45
+Programming & Problem Solving
+3.35
+133
+Rashedul Karim
+4
+Physics-I
+3.10
+Mathematics-II
+3.35
+English-II
+3.20
+Programming & Problem Solving
+3.50
+125
+Mushfiqur Rahman
+4
+Physics-I
+3.05
+Mathematics-II
+3.30
+English-II
+3.45
+Programming & Problem Solving
+3.25
+109
+Imran Chowdhury
+4
+Physics-I
+3.10
+Mathematics-II
+3.25
+English-II
+3.40
+Programming & Problem Solving
+3.30
+113
+Adnan Karim
+4
+Physics-I
+3.00
+Mathematics-II
+3.20
+English-II
+3.35
+Programming & Problem Solving
+3.45
